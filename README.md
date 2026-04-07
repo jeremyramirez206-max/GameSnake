@@ -1,6 +1,6 @@
-                                               🐍 Juego de la Serpiente (Snake) - React Native Mobile App
+                                   🐍 Juego de la Serpiente (Snake) - React Native Mobile App
 
-                                           Desarrollado por Jeremy Ramirez Escobar | Estudiante de Software UTNA.
+                                    Desarrollado por Jeremy Ramirez Escobar | Estudiante de Software UTNA.
 
 Este proyecto es una implementación moderna del clásico Juego de la Serpiente (Snake), desarrollado como una aplicación móvil nativa utilizando React Native. El enfoque principal fue dominar la gestión de estados complejos y la lógica de colisiones en tiempo real.
 
@@ -11,9 +11,9 @@ Este proyecto es una implementación moderna del clásico Juego de la Serpiente 
 
                     Lenguaje: JavaScript / TypeScript
 
-                  Gestión de Estado: useState, useEffect (Hooks)
+                    Gestión de Estado: useState, useEffect (Hooks)
 
-                   Estilos: Estilos nativos de React Native (Flexbox)
+                    Estilos: Estilos nativos de React Native (Flexbox)
 
 
 🚀 Desafíos Técnicos Implementados
@@ -33,28 +33,28 @@ Sigue estos pasos para correr el juego en tu emulador o dispositivo:
 
                                      Clona el repositorio y ejecuta:
 
-                                  git clone https://github.com/jeremyramirez206-max/[NOMBRE_TU_REPO_SNAKE]
+                                     git clone https://github.com/jeremyramirez206-max/[NOMBRE_TU_REPO_SNAKE]
 
-                             cd [NOMBRE_TU_REPO_SNAKE]
+                                     cd [NOMBRE_TU_REPO_SNAKE]
 
-                                      npm install
+                                     npm install
 
-                                        Paso 2: Iniciar Metro Bundler
+                                     Paso 2: Iniciar Metro Bundler
                                         
 En una terminal:
 
                                        npm start
 
-                               Paso 3: Ejecutar en dispositivo/emulador
+                                       Paso 3: Ejecutar en dispositivo/emulador
 En una nueva terminal, según tu plataforma:
 
 Para Android:
 
                                        npm run android
-                                Para iOS (Mac required):
+ Para iOS (Mac required):
 
-                               cd ios && pod install && cd ..
-                                     npm run ios
+                                       cd ios && pod install && cd ..
+                                       npm run ios
 
 📬 Contacto
 
