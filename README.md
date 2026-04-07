@@ -1,11 +1,11 @@
-                                   🐍 Juego de la Serpiente (Snake) - React Native Mobile App
+# 🐍 Juego de la Serpiente (Snake) - React Native Mobile App
 
-                                    Desarrollado por Jeremy Ramirez Escobar | Estudiante de Software UTNA.
+ Desarrollado por Jeremy Ramirez Escobar | Estudiante de Software UTNA.
 
 Este proyecto es una implementación moderna del clásico Juego de la Serpiente (Snake), desarrollado como una aplicación móvil nativa utilizando React Native. El enfoque principal fue dominar la gestión de estados complejos y la lógica de colisiones en tiempo real.
 
 
-🛠️ Stack Tecnológico
+# 🛠️ Stack Tecnológico
 
                     Framework: React Native (CLI)
 
@@ -16,7 +16,7 @@ Este proyecto es una implementación moderna del clásico Juego de la Serpiente 
                     Estilos: Estilos nativos de React Native (Flexbox)
 
 
-🚀 Desafíos Técnicos Implementados
+# 🚀 Desafíos Técnicos Implementados
 
 Este proyecto demuestra habilidades clave para un desarrollador mobile:
 Lógica del Movimiento: Implementación de un ciclo de juego (game loop) que actualiza la posición de la serpiente cada X milisegundos.
@@ -25,7 +25,7 @@ Generación de Comida: Algoritmo para posicionar la comida de forma aleatoria si
 Detección de Colisiones: Lógica para detectar cuando la serpiente choca contra las paredes o contra su propio cuerpo.\
 Controles de Usuario: Implementación de controles táctiles responsivos para cambiar la dirección de la serpiente.
 
-💻 Instalación y Uso (Setup)
+# 💻 Instalación y Uso (Setup)
 
 Sigue estos pasos para correr el juego en tu emulador o dispositivo:
 
@@ -56,7 +56,7 @@ Para Android:
                                        cd ios && pod install && cd ..
                                        npm run ios
 
-📬 Contacto
+# 📬 Contacto
 
 Portafolio de GitHub: github.com/jeremyramirez206-max
 
